@@ -1,11 +1,13 @@
-# CBT Thought Record Template & 10 Cognitive Distortions (EN / RU)
+# CBT Thought Record Template, GAD-7 Self-Check & 10 Cognitive Distortions
 
-Open, printable Markdown worksheets and a CSV reference table of **10 common cognitive distortions** with everyday examples and balanced CBT reframes.
+Open, printable Markdown CBT worksheets and a CSV reference table of **10 common cognitive distortions** with everyday examples and balanced reframes — plus free offline browser tools available in **8 languages** (English, Japanese, Russian, German, Swedish, Italian, Traditional Chinese, and Brazilian Portuguese).
 
-> **Interactive offline web worksheet (no account, nothing sent to a server):**
-> - English: [balm.pages.dev/cbt-thought-record](https://balm.pages.dev/cbt-thought-record/) · [10 Cognitive Distortions Guide](https://balm.pages.dev/guides/cognitive-distortions/)
-> - Русский: [balm.pages.dev/ru/cbt-thought-record](https://balm.pages.dev/ru/cbt-thought-record/) · [Справочник 10 когнитивных искажений](https://balm.pages.dev/ru/guides/cognitive-distortions/)
-> - Private iPhone app (on-device AES-256 storage, no account): [Balm on the App Store](https://apps.apple.com/app/id6778720218)
+> **Free browser tools (100% client-side, no account, zero server uploads, printable PDF):**
+> - **CBT Thought Record Builder:** [balm.okiapps.com/cbt-thought-record/](https://balm.okiapps.com/cbt-thought-record/) · [日本語](https://balm.okiapps.com/ja/cbt-thought-record/) · [Русский](https://balm.okiapps.com/ru/cbt-thought-record/) · [Deutsch](https://balm.okiapps.com/de-de/cbt-thought-record/) · [Svenska](https://balm.okiapps.com/sv/cbt-thought-record/) · [Italiano](https://balm.okiapps.com/it/cbt-thought-record/) · [繁體中文](https://balm.okiapps.com/zh-hant/cbt-thought-record/) · [Português (BR)](https://balm.okiapps.com/pt-br/cbt-thought-record/)
+> - **GAD-7 Anxiety Self-Check (Spitzer et al., 2006):** [balm.okiapps.com/anxiety-check-gad7/](https://balm.okiapps.com/anxiety-check-gad7/) · [日本語](https://balm.okiapps.com/ja/anxiety-check-gad7/) · [Русский](https://balm.okiapps.com/ru/anxiety-check-gad7/) · [Deutsch](https://balm.okiapps.com/de-de/anxiety-check-gad7/) · [Svenska](https://balm.okiapps.com/sv/anxiety-check-gad7/) · [Italiano](https://balm.okiapps.com/it/anxiety-check-gad7/) · [繁體中文](https://balm.okiapps.com/zh-hant/anxiety-check-gad7/) · [Português (BR)](https://balm.okiapps.com/pt-br/anxiety-check-gad7/)
+> - **10 Cognitive Distortions Reference Guide:** [balm.okiapps.com/guides/cognitive-distortions/](https://balm.okiapps.com/guides/cognitive-distortions/)
+> - **Honest Comparison (Balm vs Daylio vs Stoic):** [balm.okiapps.com/compare/](https://balm.okiapps.com/compare/)
+> - **Private iPhone app (AES-256 on-device encryption, Face ID, Markdown & therapist PDF export, no account):** [Balm on the App Store](https://apps.apple.com/app/id6778720218) · [balm.okiapps.com](https://balm.okiapps.com/) · [OkiApps Studio](https://okiapps.com/)
 
 ## What is inside
 - `thought-record-en.md` — 5-step CBT thought record worksheet in English (ready for Obsidian, Notion, or printing).
@@ -13,16 +15,18 @@ Open, printable Markdown worksheets and a CSV reference table of **10 common cog
 - `cognitive-distortions.csv` — structured table of 10 cognitive distortions (English + Russian: name, definition, automatic thought, balanced reframe).
 
 ## Disclaimer
-Educational and self-reflection material only. Not a medical device or therapy and does not replace a licensed doctor or therapist.
+Educational and self-reflection material only. Not a medical device, clinical diagnosis, or therapy, and does not replace a licensed doctor or therapist. If you are in crisis, contact your local emergency services (in the US, call or text 988).
 
 ---
 
-# Шаблон дневника мыслей КПТ и 10 когнитивных искажений
+# Шаблон дневника мыслей КПТ, опросник GAD-7 и 10 когнитивных искажений
 
 Открытые шаблоны дневника мыслей в формате Markdown (для Obsidian, Notion или печати) и таблица **10 частых когнитивных искажений** с жизненными примерами и сбалансированной переформулировкой.
 
-- Бесплатный бланк в браузере (без регистрации и отправки на сервер): [balm.pages.dev/ru/cbt-thought-record](https://balm.pages.dev/ru/cbt-thought-record/)
-- Полный справочник с примерами: [balm.pages.dev/ru/guides/cognitive-distortions](https://balm.pages.dev/ru/guides/cognitive-distortions/)
-- Приложение для iPhone с локальным шифрованием без аккаунта: [Balm в App Store](https://apps.apple.com/app/id6778720218)
+- Бесплатный бланк дневника мыслей КПТ в браузере (с выгрузкой в PDF, без регистрации и отправки на сервер): [balm.okiapps.com/ru/cbt-thought-record/](https://balm.okiapps.com/ru/cbt-thought-record/)
+- Бесплатный опросник самооценки тревоги GAD-7 (с печатью в PDF и немедицинским дисклеймером): [balm.okiapps.com/ru/anxiety-check-gad7/](https://balm.okiapps.com/ru/anxiety-check-gad7/)
+- Полный справочник 10 когнитивных искажений: [balm.okiapps.com/ru/guides/cognitive-distortions/](https://balm.okiapps.com/ru/guides/cognitive-distortions/)
+- Честное сравнение Balm, Daylio и Stoic: [balm.okiapps.com/ru/compare/](https://balm.okiapps.com/ru/compare/)
+- Приложение для iPhone с локальным шифрованием AES-256, экспортом в Markdown и PDF-отчётом психотерапевту без аккаунта: [Balm в App Store](https://apps.apple.com/app/id6778720218)
 
-*Материал носит справочный характер и не заменяет врача или психотерапевта.*
+*Материал носит справочный характер, не является медицинской диагностикой и не заменяет врача или психотерапевта.*
