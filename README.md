@@ -5,6 +5,7 @@ Open, printable Markdown CBT worksheets and a CSV reference table of **10 common
 > **Free browser tools (100% client-side, no account, zero server uploads, printable PDF):**
 > - **CBT Thought Record Builder:** [balm.okiapps.com/cbt-thought-record/](https://balm.okiapps.com/cbt-thought-record/) · [日本語](https://balm.okiapps.com/ja/cbt-thought-record/) · [Русский](https://balm.okiapps.com/ru/cbt-thought-record/) · [Deutsch](https://balm.okiapps.com/de-de/cbt-thought-record/) · [Svenska](https://balm.okiapps.com/sv/cbt-thought-record/) · [Italiano](https://balm.okiapps.com/it/cbt-thought-record/) · [繁體中文](https://balm.okiapps.com/zh-hant/cbt-thought-record/) · [Português (BR)](https://balm.okiapps.com/pt-br/cbt-thought-record/)
 > - **GAD-7 Anxiety Self-Check (Spitzer et al., 2006):** [balm.okiapps.com/anxiety-check-gad7/](https://balm.okiapps.com/anxiety-check-gad7/) · [日本語](https://balm.okiapps.com/ja/anxiety-check-gad7/) · [Русский](https://balm.okiapps.com/ru/anxiety-check-gad7/) · [Deutsch](https://balm.okiapps.com/de-de/anxiety-check-gad7/) · [Svenska](https://balm.okiapps.com/sv/anxiety-check-gad7/) · [Italiano](https://balm.okiapps.com/it/anxiety-check-gad7/) · [繁體中文](https://balm.okiapps.com/zh-hant/anxiety-check-gad7/) · [Português (BR)](https://balm.okiapps.com/pt-br/anxiety-check-gad7/)
+> - **CBT Distortions & Anxiety Worksheets (25 Browser-Only Guides):** [balm.okiapps.com/cbt/](https://balm.okiapps.com/cbt/)
 > - **10 Cognitive Distortions Reference Guide:** [balm.okiapps.com/guides/cognitive-distortions/](https://balm.okiapps.com/guides/cognitive-distortions/)
 > - **Honest Comparison (Balm vs Daylio vs Stoic):** [balm.okiapps.com/compare/](https://balm.okiapps.com/compare/)
 > - **Private iPhone app (AES-256 on-device encryption, Face ID, Markdown & therapist PDF export, no account):** [Balm on the App Store](https://apps.apple.com/app/id6778720218) · [balm.okiapps.com](https://balm.okiapps.com/) · [OkiApps Studio](https://okiapps.com/)
@@ -25,6 +26,7 @@ Educational and self-reflection material only. Not a medical device, clinical di
 
 - Бесплатный бланк дневника мыслей КПТ в браузере (с выгрузкой в PDF, без регистрации и отправки на сервер): [balm.okiapps.com/ru/cbt-thought-record/](https://balm.okiapps.com/ru/cbt-thought-record/)
 - Бесплатный опросник самооценки тревоги GAD-7 (с печатью в PDF и немедицинским дисклеймером): [balm.okiapps.com/ru/anxiety-check-gad7/](https://balm.okiapps.com/ru/anxiety-check-gad7/)
+- Библиотека упражнений КПТ и 12 искажений (25 страниц в браузере, EN): [balm.okiapps.com/cbt/](https://balm.okiapps.com/cbt/)
 - Полный справочник 10 когнитивных искажений: [balm.okiapps.com/ru/guides/cognitive-distortions/](https://balm.okiapps.com/ru/guides/cognitive-distortions/)
 - Честное сравнение Balm, Daylio и Stoic: [balm.okiapps.com/ru/compare/](https://balm.okiapps.com/ru/compare/)
 - Приложение для iPhone с локальным шифрованием AES-256, экспортом в Markdown и PDF-отчётом психотерапевту без аккаунта: [Balm в App Store](https://apps.apple.com/app/id6778720218)
