@@ -10,7 +10,7 @@ Open, printable Markdown CBT worksheets and a CSV reference table of **10 common
 > - **CBT Distortions & Anxiety Worksheets (25 Browser-Only Guides):** [balm.okiapps.com/cbt/](https://balm.okiapps.com/cbt/)
 > - **10 Cognitive Distortions Reference Guide:** [balm.okiapps.com/guides/cognitive-distortions/](https://balm.okiapps.com/guides/cognitive-distortions/)
 > - **Honest Comparison (Balm vs Daylio vs Stoic):** [balm.okiapps.com/compare/](https://balm.okiapps.com/compare/)
-> - **Private iPhone app (AES-256 on-device encryption, Face ID, Markdown & therapist PDF export, no account):** [Balm on the App Store](https://apps.apple.com/app/id6778720218?pt=128875023&ct=github-balm-en&mt=8) · [balm.okiapps.com](https://balm.okiapps.com/) · [OkiApps Studio](https://okiapps.com/)
+> - **Private iPhone app (AES-256 on-device encryption, Face ID, free Markdown (.md) export, personal PDF summary in Premium, no account):** [Balm on the App Store](https://apps.apple.com/app/id6778720218?pt=128875023&ct=github-balm-en&mt=8) · [balm.okiapps.com](https://balm.okiapps.com/) · [OkiApps Studio](https://okiapps.com/)
 
 ## What is inside
 - `thought-record-en.md` — 5-step CBT thought record worksheet in English (ready for Obsidian, Notion, or printing).
